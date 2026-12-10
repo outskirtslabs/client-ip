@@ -1,7 +1,7 @@
 {:min-bb-version "0.8.156"
  :deps           {outskirtslabs/bb-tasks
                   {:git/url "https://github.com/outskirtslabs/bb-tasks"
-                   :git/sha "3c1d195445aaa7f1c4f1c3e9963dbe1f6688e4ed"}}
+                   :git/sha "efccaf815b98872f1b7729646a07de2455b6e533"}}
  :pods           {clj-kondo/clj-kondo {:version "2026.01.19"}}
  :paths          ["resources" "scripts"]
  :tasks          {:requires
@@ -37,7 +37,7 @@
                    :task (apply deps-list/-main *command-line-args*)}
 
                   sbom
-                  {:doc  "Generate CycloneDX SBOM (sbom.json): bb sbom --help"
+                  {:doc  "Generate CycloneDX SBOM in target/: bb sbom --help"
                    :task (apply sbom/-main *command-line-args*)}
 
                   lint:copy-configs
