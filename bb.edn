@@ -1,7 +1,7 @@
 {:min-bb-version "0.8.156"
  :deps           {outskirtslabs/bb-tasks
                   {:git/url "https://github.com/outskirtslabs/bb-tasks"
-                   :git/sha "793160a2b4c68b32fdd927f20977351691fd5844"}}
+                   :git/sha "3c1d195445aaa7f1c4f1c3e9963dbe1f6688e4ed"}}
  :pods           {clj-kondo/clj-kondo {:version "2026.01.19"}}
  :paths          ["resources" "scripts"]
  :tasks          {:requires
